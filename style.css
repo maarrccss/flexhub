@@ -1,11 +1,11 @@
 :root {
-  --bg: #0B0912;
-  --bg-deep: #151022;
-  --ink: #F4F0FA;
-  --soft: #B9B0CC;
-  --rose: #E39BFA;
-  --card: rgba(255, 226, 226, 0.06);
-  --line: rgba(255, 226, 226, 0.12);
+  --bg: #0b0912;
+  --bg-deep: #1a1026;
+  --ink: #f6eefa;
+  --soft: #bcaec8;
+  --accent: #ee8fd8;
+  --card: rgba(238, 143, 216, 0.06);
+  --line: rgba(238, 143, 216, 0.14);
 }
 * {
   box-sizing: border-box;
@@ -16,7 +16,7 @@ body {
   font-size: 17px;
   line-height: 1.6;
   color: var(--ink);
-  background: linear-gradient(var(--bg-deep), var(--bg)) fixed;
+  background: radial-gradient(circle at 50% -10%, var(--bg-deep), var(--bg) 60%) fixed;
   min-height: 100vh;
 }
 main {
@@ -30,7 +30,7 @@ main {
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--rose);
+  color: var(--accent);
 }
 h1 {
   margin: 8px 0 6px;
@@ -38,7 +38,6 @@ h1 {
   font-weight: 400;
   font-size: 40px;
   line-height: 1.12;
-  letter-spacing: -0.01em;
 }
 h2 {
   margin: 34px 0 8px;
@@ -58,7 +57,7 @@ li {
   margin: 6px 0;
 }
 a {
-  color: var(--rose);
+  color: var(--accent);
 }
 .soft {
   color: var(--soft);
